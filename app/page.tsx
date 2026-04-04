@@ -57,13 +57,13 @@ export default function SlapLaptopLanding() {
               That's it. That's the entire app.
             </motion.p>
 
-            <motion.div variants={fadeUp} className="w-full max-w-4xl aspect-video rounded-2xl border border-white/10 bg-[#121212] shadow-[0_0_60px_rgba(138,43,226,0.15)] flex items-center justify-center mb-14 relative group">
+            {/* <motion.div variants={fadeUp} className="w-full max-w-4xl aspect-video rounded-2xl border border-white/10 bg-[#121212] shadow-[0_0_60px_rgba(138,43,226,0.15)] flex items-center justify-center mb-14 relative group">
               <div className="absolute inset-0 bg-gradient-to-tr from-[#FF007F]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-2xl" />
               <span className="text-[#A3A3A3] font-bold tracking-widest uppercase flex items-center gap-3">
                 <span className="w-3 h-3 rounded-full bg-[#FF007F] animate-pulse" />
                 Viral Video Placeholder
               </span>
-            </motion.div>
+            </motion.div> */}
 
             <motion.div variants={fadeUp} className="flex flex-col items-center w-full max-w-md">
               <a 
