@@ -41,7 +41,9 @@ export default function RootLayout({
           `}
         </Script>
         <noscript>
-          <div><img src="https://mc.yandex.ru/watch/108393157" style="position:absolute; left:-9999px;" alt="" /></div>
+          <div>
+            <img src="https://mc.yandex.ru/watch/108393157" style={{ position: "absolute", left: "-9999px" }} alt="" />
+          </div>
         </noscript>
 
         {children}
