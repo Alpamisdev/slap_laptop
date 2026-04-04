@@ -66,9 +66,12 @@ export default function SlapLaptopLanding() {
             </motion.div>
 
             <motion.div variants={fadeUp} className="flex flex-col items-center w-full max-w-md">
-              <button className="w-full relative px-8 py-6 rounded-xl bg-[#FF007F] text-white font-black text-2xl md:text-3xl uppercase tracking-wide hover:bg-[#E60073] shadow-[0_0_30px_rgba(255,0,127,0.4)] hover:shadow-[0_0_50px_rgba(255,0,127,0.8)] transition-all duration-300 scale-100 hover:scale-[1.02] active:scale-95">
+              <a 
+                href="https://e-bookstore.lemonsqueezy.com/checkout/buy/09224ca3-a2a9-4cdb-8333-fb1b88a7a040?logo=0&discount=0"
+                className="w-full relative px-8 py-6 rounded-xl bg-[#FF007F] text-white font-black text-2xl md:text-3xl uppercase tracking-wide hover:bg-[#E60073] shadow-[0_0_30px_rgba(255,0,127,0.4)] hover:shadow-[0_0_50px_rgba(255,0,127,0.8)] transition-all duration-300 scale-100 hover:scale-[1.02] active:scale-95 text-center flex items-center justify-center"
+              >
                 Get it for $3
-              </button>
+              </a>
               <span className="text-[#A3A3A3] text-sm mt-4 font-semibold uppercase tracking-wider">
                 Universal compatibility. No special hardware required.
               </span>
@@ -119,9 +122,12 @@ export default function SlapLaptopLanding() {
               Less than an espresso.<br />
               Way more fun.
             </h2>
-            <button className="w-full max-w-md relative px-8 py-6 rounded-xl bg-[#FF007F] text-white font-black text-2xl md:text-3xl uppercase tracking-wide hover:bg-[#E60073] shadow-[0_0_40px_rgba(255,0,127,0.5)] hover:shadow-[0_0_60px_rgba(255,0,127,0.9)] transition-all duration-300 scale-100 hover:scale-[1.03] active:scale-95">
+            <a 
+              href="https://e-bookstore.lemonsqueezy.com/checkout/buy/09224ca3-a2a9-4cdb-8333-fb1b88a7a040?logo=0&discount=0"
+              className="w-full max-w-md relative px-8 py-6 rounded-xl bg-[#FF007F] text-white font-black text-2xl md:text-3xl uppercase tracking-wide hover:bg-[#E60073] shadow-[0_0_40px_rgba(255,0,127,0.5)] hover:shadow-[0_0_60px_rgba(255,0,127,0.9)] transition-all duration-300 scale-100 hover:scale-[1.03] active:scale-95 text-center flex items-center justify-center"
+            >
               Get it for $3
-            </button>
+            </a>
           </motion.div>
         </section>
 
